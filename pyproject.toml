@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "serpcheap-django"
+version = "0.1.0"
+description = "Django integration for the serp.cheap Google SERP API — app, settings, cached client, management command."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "serp.cheap" }]
+keywords = ["serp", "google", "search", "django", "scraping", "api"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = ["serpcheap>=0.2", "django>=3.2"]
+
+[project.urls]
+Homepage = "https://serp.cheap"
+Documentation = "https://app.serp.cheap"
+Repository = "https://github.com/SerpCheap/serpcheap-django"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/serpcheap_django"]
