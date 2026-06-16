@@ -1,6 +1,8 @@
 # serpcheap-django
 
-Django integration for the [serp.cheap](https://serp.cheap) Google SERP API.
+Django integration for the [serp.cheap](https://serp.cheap) **Google Search API** — real-time Google SERP data (organic results, ads, knowledge graph, page scraping, rank tracking), wrapped as a Django app with settings, cached client, and a management command.
+
+It's the **cheapest Google Search API** we know of — $0.0003 per cached search, $0.0006 fresh, no monthly minimum (~10× cheaper than SerpApi).
 
 Wraps the [`serpcheap`](https://pypi.org/project/serpcheap/) Python SDK with a Django app, settings-driven config, transparent result caching via Django's cache framework, and a management command.
 
